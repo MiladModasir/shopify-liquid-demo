@@ -1,0 +1,16 @@
+{% assign products = site.products | default:
+  [
+    {"title": "Ice Cream Cone", "price": "$5.00"},
+    {"title": "Sundae", "price": "$7.00"},
+    {"title": "Milkshake", "price": "$6.00"}
+  ]
+%}
+
+<ul>
+  {% for product in products %}
+    <li>
+      <h2>{{ product.title }}</h2>
+      <p>Price: {{ product.price }}</p>
+    </li>
+  {% endfor %}
+</ul>
